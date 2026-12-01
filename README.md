@@ -12,3 +12,7 @@ Soleyman Journey
 
 extra additions
 
+
+
+* Made different branches for changes 
+
